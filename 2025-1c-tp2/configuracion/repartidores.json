@@ -1,0 +1,31 @@
+[
+  { "posicion": [15, 30] },
+  { "posicion": [55, 55] },
+  { "posicion": [20, 0] },
+  { "posicion": [30, 0] },
+  { "posicion": [40, 0] },
+
+  { "posicion": [0, 20] },
+  { "posicion": [10, 20] },
+  { "posicion": [20, 20] },
+  { "posicion": [30, 20] },
+  { "posicion": [40, 20] },
+
+  { "posicion": [0, 40] },
+  { "posicion": [10, 40] },
+  { "posicion": [20, 40] },
+  { "posicion": [30, 40] },
+  { "posicion": [40, 40] },
+
+  { "posicion": [0, 60] },
+  { "posicion": [10, 60] },
+  { "posicion": [20, 60] },
+  { "posicion": [30, 60] },
+  { "posicion": [40, 60] },
+
+  { "posicion": [50, 80] },
+  { "posicion": [60, 80] },
+  { "posicion": [70, 80] },
+  { "posicion": [80, 80] },
+  { "posicion": [90, 80] }
+]

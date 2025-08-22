@@ -1,0 +1,4 @@
+[
+  { "nombre": "Don Julio", "posicion": [15, 30], "direccion": "localhost:3001" },
+  { "nombre": "La Cabrera", "posicion": [25, 40], "direccion": "localhost:3002" }
+]
